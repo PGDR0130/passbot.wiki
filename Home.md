@@ -11,9 +11,6 @@
 
 * [Youtube 成品]( URL )
 
-***
-
-
 
 
 ### 程式碼
@@ -41,4 +38,6 @@
 > [discord.py](https://pypi.org/project/discord.py/)
 > 
 > [異步套件(asyncio)](https://pypi.org/project/asyncio/)
+> 
+> [pysqlite3](https://pypi.org/project/pysqlite3/)
 
