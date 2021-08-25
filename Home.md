@@ -1,10 +1,11 @@
 # Discord機器人製作
-`109-2 竹北高中 高一下`
-109-2 竹北高中 高一下 自主學習 
+`109-2 高一下自主學習 `
+
+竹北高中 11311 張哲誠
 
 用Python 的 Discord API 做出一個可以儲存密碼的機器人
 
-機器人的名子是 Passbot
+機器人的名子叫Passbot
 
 ***
 
@@ -36,7 +37,7 @@
 > [Cancel pending](https://stackoverflow.com/questions/57673106/how-to-cancel-a-pending-wait-for) - stackoverflow questions
 
 
-### 使用的pip套件
+### 使用的套件
 > [discord.py](https://pypi.org/project/discord.py/)
 > 
 > [異步套件(asyncio)](https://pypi.org/project/asyncio/)
