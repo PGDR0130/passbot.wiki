@@ -3,10 +3,9 @@
 
 竹北高中 11311 張哲誠
 
-用Python 的 Discord API 做出一個可以儲存密碼的機器人
+用Discord API + Pyhton做出一個可以儲存密碼的機器人Passbot
 
-機器人的名子叫Passbot
-
+![passbot](https://lh3.googleusercontent.com/XLi3bGRjv1IKd-pOsTZf5UTgaQ7vJjjeUDUy37M8LD0r5jXsJJPJP9kyKIiSI_j80NpHpg=s85)
 ***
 
 * [Youtube 成品]( URL )
