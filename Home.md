@@ -13,12 +13,12 @@
 
 
 ### 程式碼
-> [完整程式碼]( URL )
->> [加密器程式碼](URL) (edcode.py)
+> [完整程式碼]( https://github.com/PGDR0130/passbot )
+>> [加密器程式碼](https://github.com/PGDR0130/passbot/blob/master/edcode.py) (edcode.py)
 >> 
->> [SQLite 讀寫](URL) (sql_handler.py)
+>> [SQLite 讀寫](https://github.com/PGDR0130/passbot/blob/master/sql_handler.py) (sql_handler.py)
 >> 
->> [JSON檔案讀寫](URL) (setRW.py)
+>> [JSON檔案讀寫](https://github.com/PGDR0130/passbot/blob/master/setRW.py) (setRW.py)
 
 
 
