@@ -1,24 +1,50 @@
-# Discord機器人製作
+# Discord機器人製作 - Passbot
 `109-2 高一下自主學習 `
 
 竹北高中 11311 張哲誠
 
-用Discord API + Pyhton做出一個可以儲存密碼的機器人Passbot
+用Discord API + Pyhton做出一個可以儲存密碼的機器人-->Passbot
 
-![passbot](https://lh3.googleusercontent.com/XLi3bGRjv1IKd-pOsTZf5UTgaQ7vJjjeUDUy37M8LD0r5jXsJJPJP9kyKIiSI_j80NpHpg=s85)
+
 ***
+
 
 * [Youtube 成品]( URL )
 
+**作品簡述:**
 
 
-### 程式碼
-> [完整程式碼]( https://github.com/PGDR0130/passbot )
->> [加密器程式碼](https://github.com/PGDR0130/passbot/blob/master/edcode.py) (edcode.py)
->> 
->> [SQLite 讀寫](https://github.com/PGDR0130/passbot/blob/master/sql_handler.py) (sql_handler.py)
->> 
->> [JSON檔案讀寫](https://github.com/PGDR0130/passbot/blob/master/setRW.py) (setRW.py)
+
+
+***
+
+
+
+
+### Passbot 指令
+
+
+
+>  **密碼**
+> 
+> > `#addpass` - 增加新的密碼到資料庫
+> > 
+> > `#findpass` - 拿取資料庫裡儲存的密碼
+> > 
+> > `#deletepass` - 刪除密碼
+> > 
+> > `#passlist` - 列出所有儲存的密碼
+> 
+>  **設定**
+> > 
+> > `#listSettings` - 列出所有設定
+> > 
+> > `#settingChange` - 更改設定
+> > 
+>  特殊
+> > `#end_session` - 可以在發收錯誤或跳出#addpass、#findpass使用
+
+
 
 
 
@@ -34,9 +60,23 @@
 
 
 ### 使用的套件
-> [discord.py](https://pypi.org/project/discord.py/)
+> [discord.py](https://pypi.org/project/discord.py/) - Discord API 套件
 > 
 > [異步套件(asyncio)](https://pypi.org/project/asyncio/)
 > 
-> [pysqlite3](https://pypi.org/project/pysqlite3/)
+> [pysqlite3](https://pypi.org/project/pysqlite3/) - sqlite3 資料庫套件
+
+
+
+### 程式碼
+> [完整程式碼]( https://github.com/PGDR0130/passbot )
+>> [加密器程式碼](https://github.com/PGDR0130/passbot/blob/master/edcode.py) (edcode.py)
+>> 
+>> [SQLite 讀寫](https://github.com/PGDR0130/passbot/blob/master/sql_handler.py) (sql_handler.py)
+>> 
+>> [JSON檔案讀寫](https://github.com/PGDR0130/passbot/blob/master/setRW.py) (setRW.py)
+>> 
+>> [Relp.it 建立網站](https://github.com/PGDR0130/passbot/blob/master/keep_alive.py) (keep_alive.py) - By.Beau Carnes
+
+
 
