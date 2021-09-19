@@ -42,7 +42,7 @@
 > > `#settingChange` - 更改設定
 > > 
 >  特殊
-> > `#end_session` - 可以在發收錯誤或跳出#addpass、#findpass使用
+> > `#end_session` - 可以在發生錯誤或終止#addpass、#findpass使用
 
 
 
