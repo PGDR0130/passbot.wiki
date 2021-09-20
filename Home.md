@@ -3,7 +3,7 @@
 
 竹北高中 11311 張哲誠
 
-用Discord API + Pyhton做出一個可以儲存密碼的機器人-->Passbot
+用Discord API + Pyhton做出一個密碼的機器人-->Passbot
 
 
 ***
@@ -13,6 +13,9 @@
 
 **作品簡述:**
 
+一個可以管理密碼的機器人，在不同的裝置使用，並且所有的密碼都加密儲存在雲端。  
+
+使用Repl.it線上編譯器當作Discord機器人的伺服器，使用UptimeRobot讓編譯器不休眠。
 
 
 
