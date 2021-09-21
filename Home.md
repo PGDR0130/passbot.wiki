@@ -81,6 +81,8 @@
 >> [JSON檔案讀寫](https://github.com/PGDR0130/passbot/blob/master/setRW.py) (setRW.py)
 >> 
 >> [Relp.it 建立網站](https://github.com/PGDR0130/passbot/blob/master/keep_alive.py) (keep_alive.py) - By.Beau Carnes
+> 
+> [異步協成範例](https://gist.github.com/PGDR0130/2caa30b19446236e5c26fc97e2904c99)
 
 
 
