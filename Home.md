@@ -1,4 +1,4 @@
-# Discord機器人製作 - Passbot
+# Discord密碼機器人製作 - Passbot
 `109-2 高一下自主學習`    竹北高中 11311 張哲誠
 
 用Discord API + Pyhton做出一個密碼的機器人-->Passbot
