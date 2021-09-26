@@ -9,6 +9,8 @@
 
 * [Youtube 成品]( https://youtu.be/3t7k3uaSm8I )
 
+* [準備檔案](https://drive.google.com/drive/folders/1vSz8nacTxxIkSUmdMed60ukV4vNs0VxC?usp=sharing)
+
 **作品簡述:**
 
 一個可以管理密碼的機器人，在不同的裝置使用，並且所有的密碼都加密儲存在雲端。  
